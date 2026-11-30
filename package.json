@@ -240,7 +240,7 @@
     "eslint": "^10.15.0"
   },
   "dependencies": {
-    "ignore": "^7.0.16"
+    "ignore": "^7.0.17"
   },
   "license": "MIT",
   "extensionKind": [
